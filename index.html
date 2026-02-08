@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Website</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: transparent;
+            transition: background-color 0.3s ease;
+            z-index: 1000;
+        }
+
+        /* Color change on scroll */
+        nav.scrolled {
+            background-color: #8B0000; /* Dark Red */
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Navigation Links */
+        ul {
+            list-style: none;
+            display: flex;
+        }
+
+        ul li {
+            margin-left: 25px;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            padding: 5px;
+            transition: color 0.3s, background-color 0.3s;
+        }
+
+        /* Hover color change */
+        ul li a:hover {
+            color: #8B0000;
+            background-color: #FFD700; /* Gold */
+            border-radius: 5px;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 120px 50px;
+            text-align: center;
+        }
+
+        section img {
+            width: 60%;
+            max-width: 500px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Home Section */
+        #home {
+            height: 100vh;
+            background: url("https://images.unsplash.com/photo-1498654896293-37aacf113fd9") no-repeat center;
+            background-size: cover;
+            color: white;
+        }
+
+        #home h1 {
+            margin-top: 100px;
+            font-size: 45px;
+        }
+
+        /* Other Sections */
+        #menu, #about, #contact {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <nav id="navbar">
+        <div class="logo">🍴 Food Corner</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to Food Corner</h1>
+        <p>Delicious food, happy mood</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h1>Our Menu</h1>
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Food Menu">
+        <p>Pizza • Burger • Biryani • Desserts</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h1>About Us</h1>
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9" alt="Restaurant Interior">
+        <p>We serve fresh and tasty food with love.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h1>Contact Us</h1>
+        <p>Email: foodcorner@gmail.com</p>
+        <p>Phone: +91 98765 43210</p>
+    </section>
+
+    <!-- JavaScript for Scroll Effect -->
+    <script>
+        window.addEventListener("scroll", function () {
+            const navbar = document.getElementById("navbar");
+            if (window.scrollY > 50) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
+            }
+        });
+    </script>
+
+</body>
+</html>
